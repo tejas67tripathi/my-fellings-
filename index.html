@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ultimate Love Cinematic ❤</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<video autoplay muted loop id="bgVideo">
+  <source src="bg.mp4" type="video/mp4">
+</video>
+
+<canvas id="particles"></canvas>
+
+<audio id="music" loop>
+  <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<div class="overlay"></div>
+
+<div class="card">
+
+<div id="ai">Initializing love system...</div>
+
+<h1 id="question"></h1>
+
+<div class="btns">
+
+<button id="yesBtn" onclick="answer(true)">Yes ❤</button>
+
+<button id="noBtn" onclick="answer(false)">No 💔</button>
+
+</div>
+
+<p id="reply"></p>
+
+<div class="heartbeat"></div>
+
+</div>
+
+<div id="final" class="final hide">
+
+<img id="finalImg">
+
+<h1 id="score"></h1>
+
+<p id="finalText"></p>
+
+<button onclick="shareWA()">Share on WhatsApp ❤</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+
+</html>
